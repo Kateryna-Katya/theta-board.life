@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+    </title>
+<link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="./#hero" class="logo">
+                <span class="logo__dot"></span>
+                <?= $domainTitle ?>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="./#hero" class="nav__link">Главная</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
+                    <li><a href="./#process" class="nav__link">Процесс</a></li>
+                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <a href="./#contact" class="btn btn--outline header__btn">
+                <span>Связаться</span>
+            </a>
+
+            <button class="burger" id="burger" aria-label="Menu">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+<section class="hero" id="hero">
+    <div class="container hero__container">
+        <div class="hero__content" data-aos="fade-right">
+            <div class="hero__badge">AI-инструменты для реальных задач</div>
+            <h1 class="hero__title">Технологии нового поколения для <span>ваших ботов</span></h1>
+            <p class="hero__text">Разработка ботов от простых чатиков до AI-ассистентов. Постройте архитектуру, которая
+                переосмыслит ваш подход к развитию.</p>
+            <div class="hero__actions">
+                <a href="#contact" class="btn btn--primary">Начать сейчас</a>
+                <a href="#capabilities" class="btn btn--outline">Узнать детали</a>
+            </div>
+        </div>
+        <div class="hero__visual" data-aos="zoom-in">
+            <div class="ai-core">
+                <div class="ai-core__sphere"></div>
+                <div class="ai-core__ring"></div>
+                <div class="ai-core__ring"></div>
+                <div class="ai-core__ring"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="capabilities" id="capabilities">
+    <div class="container">
+        <div class="section-head" data-aos="fade-up">
+            <h2 class="section-title">Что умеют <span>наши системы</span></h2>
+            <p class="section-subtitle">Решения, которые меняют правила игры в коммуникациях.</p>
+        </div>
+
+        <div class="capabilities__grid">
+            <div class="bubble-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="bubble-card__icon"><i class="fas fa-brain"></i></div>
+                <h3 class="bubble-card__title">Интеграция GPT-4</h3>
+                <p class="bubble-card__text">Подключаем топовые языковые модели для ведения живого диалога и понимания
+                    контекста.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+            <div class="bubble-card bubble-card--alt" data-aos="fade-up" data-aos-delay="200">
+                <div class="bubble-card__icon"><i class="fas fa-bolt"></i></div>
+                <h3 class="bubble-card__title">No-code Архитектура</h3>
+                <p class="bubble-card__text">Удобная адаптация без сложностей. Управляйте логикой бота без написания
+                    кода.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+            <div class="bubble-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="bubble-card__icon"><i class="fas fa-plug"></i></div>
+                <h3 class="bubble-card__title">Webhooks & API</h3>
+                <p class="bubble-card__text">Передовая цифровая инфраструктура для связи с любой вашей CRM или базой
+                    данных.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+            <div class="bubble-card bubble-card--alt" data-aos="fade-up" data-aos-delay="400">
+                <div class="bubble-card__icon"><i class="fas fa-robot"></i></div>
+                <h3 class="bubble-card__title">AI-ассистенты</h3>
+                <p class="bubble-card__text">Создаем экспертную поддержку на всех этапах, которая обучается на ваших
+                    данных.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+            <div class="bubble-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="bubble-card__icon"><i class="fas fa-clock"></i></div>
+                <h3 class="bubble-card__title">Автоматизация 24/7</h3>
+                <p class="bubble-card__text">Технологии, которые работают на вас круглосуточно, обрабатывая тысячи
+                    запросов.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+            <div class="bubble-card bubble-card--alt" data-aos="fade-up" data-aos-delay="600">
+                <div class="bubble-card__icon"><i class="fas fa-chart-line"></i></div>
+                <h3 class="bubble-card__title">Аналитика роста</h3>
+                <p class="bubble-card__text">Стратегия роста на базе инноваций: оценивайте эффективность каждого
+                    диалога.</p>
+                <div class="bubble-card__tail"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="process" id="process">
+    <div class="container">
+        <div class="process__inner">
+            <div class="section-head section-head--left" data-aos="fade-right">
+                <h2 class="section-title">Пошаговый путь <span>к результату</span></h2>
+                <p class="section-subtitle">Воплотите мечты в реальность за 4 простых этапа.</p>
+            </div>
+
+            <div class="process__list">
+                <div class="process-item" data-aos="fade-left" data-aos-delay="100">
+                    <div class="process-item__num">01</div>
+                    <div class="process-item__info">
+                        <h4>Анализ и Концепт</h4>
+                        <p>Изучаем ваши задачи и подбираем оптимальный стек технологий.</p>
+                    </div>
+                </div>
+                <div class="process-item" data-aos="fade-left" data-aos-delay="200">
+                    <div class="process-item__num">02</div>
+                    <div class="process-item__info">
+                        <h4>Проектирование</h4>
+                        <p>Создаем «карту мыслей» бота и логические цепочки переходов.</p>
+                    </div>
+                </div>
+                <div class="process-item" data-aos="fade-left" data-aos-delay="300">
+                    <div class="process-item__num">03</div>
+                    <div class="process-item__info">
+                        <h4>Разработка и Тест</h4>
+                        <p>Пишем код, обучаем нейросеть и проводим стресс-тестирование.</p>
+                    </div>
+                </div>
+                <div class="process-item" data-aos="fade-left" data-aos-delay="400">
+                    <div class="process-item__num">04</div>
+                    <div class="process-item__info">
+                        <h4>Деплой и Поддержка</h4>
+                        <p>Запуск проекта и непрерывная экспертная поддержка на всех этапах.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="blog" id="blog">
+    <div class="container">
+        <div class="section-head" data-aos="fade-up">
+            <h2 class="section-title">Наш <span>Expert Blog</span></h2>
+            <p class="section-subtitle">Передовая цифровая инфраструктура и инсайты индустрии.</p>
+        </div>
+
+        <div class="blog__grid">
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="blog-card__img">
+                    <img src="/img/one.jpg" alt="AI Trends">
+                    <span class="blog-card__tag">Технологии</span>
+                </div>
+                <div class="blog-card__body">
+                    <time>12.02.2026</time>
+                    <h3>Инновационная технология GPT-5: Чего ждать разработчикам?</h3>
+                    <p>Разбираем решения, которые меняют правила игры в сфере автоматизации клиентского сервиса.</p>
+                    <a href="#contact" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="blog-card__img">
+                    <img src="/img/two.jpg" alt="Bot UX">
+                    <span class="blog-card__tag">Дизайн</span>
+                </div>
+                <div class="blog-card__body">
+                    <time>10.02.2026</time>
+                    <h3>Психология диалога: Как сделать бота человечным</h3>
+                    <p>Методологии, доказавшие эффективность: как повысить удержание пользователей через UX.</p>
+                    <a href="#contact" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="blog-card__img">
+                    <img src="/img/three.jpg" alt="Passive Income">
+                    <span class="blog-card__tag">Бизнес</span>
+                </div>
+                <div class="blog-card__body">
+                    <time>08.02.2026</time>
+                    <h3>Технология для пассивного дохода через AI-ботов</h3>
+                    <p>Стратегия роста на базе инноваций: как автоматизировать продажи и снизить косты на саппорт.</p>
+                    <a href="#contact" class="blog-card__link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="faq__grid">
+            <div class="faq__content" data-aos="fade-right">
+                <h2 class="section-title">Частые <span>вопросы</span></h2>
+                <p class="section-subtitle">Экспертная поддержка на всех этапах. Если не нашли ответ — напишите нам.</p>
+                <div class="faq__image">
+                    <img src="/img/four.jpg" alt="Support">
+                </div>
+            </div>
+
+            <div class="faq__list" data-aos="fade-left">
+                <div class="faq-item">
+                    <button class="faq-item__trigger">
+                        <span>Как быстро происходит подключение?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>Подключение занимает 2 минуты для базовых моделей. Сложная интеграция с вашей CRM может
+                            занять от 3 до 5 рабочих дней.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__trigger">
+                        <span>Нужны ли навыки программирования?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>Нет, наша платформа создана так, чтобы в ней было легко разобраться без опыта. Вы получаете
+                            пошаговый путь, понятный каждому.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__trigger">
+                        <span>Предложение актуально только в Италии?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>Платформа уже доступна в Европе и странах ЕС, включая Италию, Германию и Францию.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__trigger">
+                        <span>Какую модель AI вы используете?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>Мы работаем с передовыми решениями: GPT-4o, Claude 3.5 и собственными Llama-инстансами для
+                            максимальной безопасности данных.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact__grid">
+            <div class="contact__info" data-aos="fade-right">
+                <div class="section-head section-head--left">
+                    <h2 class="section-title">Готовы <span>начать?</span></h2>
+                    <p class="section-subtitle">Бесплатная консультация по всем вопросам. Наши эксперты свяжутся с вами
+                        в течение 15 минут.</p>
+                </div>
+
+                <div class="contact__methods">
+                    <div class="contact__method">
+                        <div class="contact__method-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <span>Позвоните нам</span>
+                            <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        </div>
+                    </div>
+                    <div class="contact__method">
+                        <div class="contact__method-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <span>Напишите e-mail</span>
+                            <a href="mailto:support@<?= $fullDomain ?>">support@
+                                <?= $fullDomain ?>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact__method">
+                        <div class="contact__method-icon"><i class="fas fa-location-dot"></i></div>
+                        <div>
+                            <span>Наш офис в Риме</span>
+                            <p>Via dei Condotti, 10, 00187 Roma RM, Italy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__form-wrapper" data-aos="fade-left">
+                <form action="#" class="contact__form" id="ai-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="E-mail адрес" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" id="phone" placeholder="Телефон" pattern="[0-9+]*"
+                            title="Пожалуйста, вводите только цифры" required>
+                    </div>
+
+                    <div class="form-captcha">
+                        <label for="captcha" id="captcha-label">Решите пример: 5 + 3 =</label>
+                        <input type="number" id="captcha-input" placeholder="?" required>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="policy" required>
+                        <label for="policy">Я согласен с <a href="./personal-data-policy.php">политикой обработки
+                                данных</a></label>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <span>Запросить доступ</span>
+                    </button>
+
+                    <div class="form-status" id="form-status">
+                        <div class="form-status__content">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Запрос отправлен!</h4>
+                            <p>Система приняла ваши данные. Мы перезвоним вам в ближайшее время.</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="./#hero" class="logo footer__logo">
+                    <span class="logo__dot"></span>
+                    <?= $domainTitle ?>
+                </a>
+                <p class="footer__description">
+                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
+                    экосистем.
+                </p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__links">
+                    <li><a href="./#hero">Главная</a></li>
+                    <li><a href="./#capabilities">Возможности</a></li>
+                    <li><a href="./#process">Процесс</a></li>
+                    <li><a href="./#blog">Блог</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Документы</h4>
+                <ul class="footer__links">
+                    <li><a href="./privacy.php">Privacy Policy</a></li>
+                    <li><a href="./cookies.php">Cookie Policy</a></li>
+                    <li><a href="./terms.php">Terms of Service</a></li>
+                    <li><a href="./return.php">Return Policy</a></li>
+                    <li><a href="./disclaimer.php">Disclaimer</a></li>
+                    <li><a href="./contact.php">Contact Us</a></li>
+                    <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <ul class="footer__contacts">
+                    <li>
+                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                    </li>
+                    <li>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
+                            <?= $fullDomain ?>
+                        </a>
+                    </li>
+                    <li>
+                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <p>&copy; 2026
+                <?= $domainTitle ?>. Платформа доступна в Европе.
+            </p>
+        </div>
+    </footer>
+<div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav">
+        <ul>
+            <li><a href="./#hero">Главная</a></li>
+            <li><a href="./#capabilities">Возможности</a></li>
+            <li><a href="./#process">Процесс</a></li>
+            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#faq">FAQ</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="cookie-popup" class="cookie-popup">
+    <div class="cookie-popup__content">
+        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
+                политике</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+    </div>
+</div>
+<script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
