@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     
-    /* --- 1. Плавный скролл (Lenis) --- */
+    /* --- 1. Płynny scroll (Lenis) --- */
     const lenis = new Lenis();
     function raf(time) {
         lenis.raf(time);
@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     requestAnimationFrame(raf);
 
-    /* --- 2. Инициализация AOS (Анимации при скролле) --- */
+    /* --- 2. Inicjalizacja AOS (Animacje przy przewijaniu) --- */
     AOS.init({
         duration: 1000,
         once: true,
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     lenis.on('scroll', AOS.refresh);
 
-    /* --- 3. Мобильное меню (Burger) --- */
+    /* --- 3. Menu mobilne (Burger) --- */
     const burger = document.getElementById('burger');
     const mobileMenu = document.getElementById('mobile-menu');
     const navLinks = document.querySelectorAll('.mobile-nav a');
@@ -26,12 +26,12 @@ document.addEventListener('DOMContentLoaded', () => {
         burger.addEventListener('click', () => {
             burger.classList.toggle('active');
             mobileMenu.classList.toggle('active');
-            // Блокировка скролла при открытом меню
+            // Blokada scrolla przy otwartym menu
             document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
         });
     }
 
-    // Закрытие меню при клике на ссылку
+    // Zamknięcie menu po kliknięciu w link
     navLinks.forEach(link => {
         link.addEventListener('click', () => {
             burger.classList.remove('active');
@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    /* --- 4. Header эффект при скролле --- */
+    /* --- 4. Efekt Header przy przewijaniu --- */
     const header = document.querySelector('.header');
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    /* --- 5. FAQ Аккордеон --- */
+    /* --- 5. FAQ Akordeon --- */
     document.querySelectorAll('.faq-item__trigger').forEach(trigger => {
         trigger.addEventListener('click', () => {
             const parent = trigger.parentNode;
@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    /* --- 6. Логика формы контактов --- */
+    /* --- 6. Logika formularza kontaktowego --- */
     let captchaAnswer;
     const captchaLabel = document.getElementById('captcha-label');
     const captchaInput = document.getElementById('captcha-input');
@@ -75,7 +75,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const num1 = Math.floor(Math.random() * 10) + 1;
         const num2 = Math.floor(Math.random() * 10) + 1;
         captchaAnswer = num1 + num2;
-        captchaLabel.innerText = `Решите пример: ${num1} + ${num2} =`;
+        // Перевод на польский: Rozwiąż działanie
+        captchaLabel.innerText = `Rozwiąż działanie: ${num1} + ${num2} =`;
     }
 
     if (phoneInput) {
@@ -90,21 +91,26 @@ document.addEventListener('DOMContentLoaded', () => {
             const userAnswer = parseInt(captchaInput.value);
             
             if (userAnswer !== captchaAnswer) {
-                alert('Ошибка в примере! Попробуйте еще раз.');
+                // Сообщение об ошибке на польском
+                alert('Błąd w obliczeniach! Spróbuj ponownie.');
                 generateCaptcha();
                 captchaInput.value = '';
                 return;
             }
 
             const btn = contactForm.querySelector('button');
-            btn.innerText = "Система обрабатывает...";
+            const originalBtnText = btn.innerText;
+            // Текст загрузки на польском
+            btn.innerText = "System przetwarza...";
             btn.disabled = true;
 
-            // Имитация AJAX
+            // Imitacja AJAX
             setTimeout(() => {
                 formStatus.classList.add('show');
                 contactForm.reset();
                 generateCaptcha();
+                btn.innerText = originalBtnText;
+                btn.disabled = false;
             }, 1500);
         });
     }
@@ -115,10 +121,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const cookiePopup = document.getElementById('cookie-popup');
     const cookieAccept = document.getElementById('cookie-accept');
 
-    // Проверка, принимал ли пользователь куки ранее
+    // Sprawdzenie, czy użytkownik zaakceptował cookies wcześniej
     if (!localStorage.getItem('cookies-accepted')) {
         setTimeout(() => {
-            cookiePopup.classList.add('show');
+            if (cookiePopup) cookiePopup.classList.add('show');
         }, 2000);
     }
 

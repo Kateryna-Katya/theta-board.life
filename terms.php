@@ -12,13 +12,13 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
 ?>
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+        <?= $domainTitle ?> — Sztuka tworzenia asystentów AI
     </title>
 <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
@@ -43,16 +43,16 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
             <nav class="nav" id="nav">
                 <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
-                    <li><a href="./#process" class="nav__link">Процесс</a></li>
-                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#hero" class="nav__link">Główna</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Możliwości</a></li>
+                    <li><a href="./#process" class="nav__link">Proces</a></li>
+                    <li><a href="./#blog" class="nav__link">Blog</a></li>
                     <li><a href="./#faq" class="nav__link">FAQ</a></li>
                 </ul>
             </nav>
 
             <a href="./#contact" class="btn btn--outline header__btn">
-                <span>Связаться</span>
+                <span>Kontakt</span>
             </a>
 
             <button class="burger" id="burger" aria-label="Menu">
@@ -63,101 +63,101 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 <main>
     <section class="pages">
         <div class="container">
-            <h1 data-aos="fade-up">Условия использования</h1>
+            <h1 data-aos="fade-up">Warunki korzystania</h1>
 
             <p data-aos="fade-up" data-aos-delay="100">
-                Добро пожаловать на платформу <strong><?= $domainTitle ?></strong>! Настоящие Условия использования
-                (далее — «Условия» или «Соглашение») представляют собой юридически
-                обязывающий договор между вами (далее — «Пользователь») и <strong><?= $domainTitle ?></strong>
-                (далее — «Компания», «мы», «нас»). Пожалуйста, внимательно
-                ознакомьтесь с ними. Используя наш сайт и любые связанные с ним
-                услуги по изучению и разработке AI-решений, вы подтверждаете свое полное и безоговорочное согласие с
-                данными Условиями. Если вы не согласны, вы должны немедленно
-                прекратить использование сайта.
+                Witamy na platformie <strong><?= $domainTitle ?></strong>! Niniejsze Warunki korzystania 
+                (dalej — „Warunki” lub „Umowa”) stanowią prawnie 
+                wiążącą umowę pomiędzy Tobą (dalej — „Użytkownik”) a <strong><?= $domainTitle ?></strong> 
+                (dalej — „Firma”, „my”, „nas”). Prosimy o uważne 
+                zapoznanie się z nimi. Korzystając z naszej witryny oraz wszelkich powiązanych z nią 
+                usług w zakresie nauki i projektowania rozwiązań AI, potwierdzasz pełną i bezwarunkową zgodę na 
+                niniejsze Warunki. Jeśli nie zgadzasz się z nimi, powinieneś natychmiast 
+                zaprzestać korzystania z serwisu.
             </p>
 
-            <h2 data-aos="fade-up">1. Предмет Соглашения</h2>
+            <h2 data-aos="fade-up">1. Przedmiot Umowy</h2>
             <p data-aos="fade-up">
-                Компания предоставляет Пользователю доступ к использованию сайта
-                <strong><?= $fullDomain ?></strong> и его функционала, включая, но не ограничиваясь: доступ к
-                инновационным материалам по архитектуре нейросетей, статьям в блоге, техническим консультациям по внедрению ботов 
-                и другим инструментам автоматизации (далее — «Услуги»). Настоящее Соглашение регулирует все аспекты
-                взаимодействия Пользователя с платформой.
+                Firma zapewnia Użytkownikowi dostęp do korzystania z witryny 
+                <strong><?= $fullDomain ?></strong> oraz jej funkcjonalności, w tym między innymi: dostępu do 
+                innowacyjnych materiałów dotyczących architektury sieci neuronowych, artykułów na blogu, konsultacji technicznych w zakresie wdrażania botów 
+                oraz innych narzędzi automatyzacji (dalej — „Usługi”). Niniejsza Umowa reguluje wszystkie aspekty 
+                interakcji Użytkownika z platformą.
             </p>
 
-            <h2 data-aos="fade-up">2. Обязанности и права Пользователя</h2>
+            <h2 data-aos="fade-up">2. Prawa i obowiązki Użytkownika</h2>
             <p data-aos="fade-up">
-                Вы обязуетесь использовать сайт исключительно в законных и личных
-                некоммерческих целях. При использовании платформы <strong><?= $domainTitle ?></strong>
-                <strong>запрещается</strong>:
+                Zobowiązujesz się korzystać z witryny wyłącznie w celach zgodnych z prawem oraz osobistych 
+                niekomercyjnych. Podczas korzystania z platformy <strong><?= $domainTitle ?></strong> 
+                <strong>zabrania się</strong>:
             </p>
             <ul class="pages__list" data-aos="fade-up">
                 <li>
-                    Публиковать, передавать или распространять любую информацию,
-                    которая является незаконной, нарушает авторские права на программный код или разжигает ненависть.
+                    Publikowania, przesyłania lub rozpowszechniania jakichkolwiek informacji, 
+                    które są niezgodne z prawem, naruszają prawa autorskie do kodu oprogramowania lub nawołują do nienawiści.
                 </li>
                 <li>
-                    Предпринимать любые действия, которые могут нарушить нормальную
-                    работу сайта, его безопасность или привести к перегрузке
-                    цифровой инфраструктуры <strong><?= $domainTitle ?></strong>.
+                    Podejmowania jakichkolwiek działań, które mogą zakłócić normalne 
+                    funkcjonowanie witryny, jej bezpieczeństwo lub prowadzić do przeciążenia 
+                    infrastruktury cyfrowej <strong><?= $domainTitle ?></strong>.
                 </li>
                 <li>
-                    Использовать сторонние скрипты для автоматизированного сбора данных 
-                    с сайта без нашего предварительного письменного разрешения.
+                    Używania skryptów zewnętrznych do zautomatyzowanego zbierania danych 
+                    z witryny bez naszej uprzedniej pisemnej zgody.
                 </li>
                 <li>
-                    Предоставлять недостоверную информацию при заполнении форм обратной связи или запросов на разработку.
+                    Podawania nieprawdziwych informacji podczas wypełniania formularzy kontaktowych lub zapytań o realizację projektów.
                 </li>
             </ul>
 
-            <h2 data-aos="fade-up">3. Интеллектуальная собственность</h2>
+            <h2 data-aos="fade-up">3. Własność intelektualna</h2>
             <p data-aos="fade-up">
-                Весь контент, размещенный на сайте <strong><?= $fullDomain ?></strong>, включая тексты об AI-технологиях, графику,
-                логотипы и программный код (далее — «Контент»), является объектом интеллектуальной
-                собственности Компании или ее партнеров. Вам предоставляется ограниченная
-                лицензия на доступ к Контенту в личных целях для профессионального развития в сфере автоматизации. 
-                Любое копирование или распространение алгоритмов и текстов без предварительного 
-                письменного разрешения правообладателя строго запрещено.
+                Wszystkie treści zamieszczone w witrynie <strong><?= $fullDomain ?></strong>, w tym teksty o technologiach AI, grafiki, 
+                loga oraz kod oprogramowania (dalej — „Treści”), są przedmiotem własności intelektualnej 
+                Firmy lub jej partnerów. Użytkownikowi udzielana jest ograniczona 
+                licencja na dostęp do Treści w celach osobistych dla rozwoju zawodowego w branży automatyzacji. 
+                Jakiekolwiek kopiowanie lub rozpowszechnianie algorytmów i tekstów bez uprzedniej 
+                pisemnej zgody właściciela praw jest surowo zabronione.
             </p>
 
-            <h2 data-aos="fade-up">4. Ограничение ответственности и отказ от гарантий</h2>
+            <h2 data-aos="fade-up">4. Ograniczenie odpowiedzialności i brak gwarancji</h2>
             <p data-aos="fade-up">
-                Услуги и все материалы на сайте предоставляются по принципу «как
-                есть» (as is). Мы не даем никаких гарантий, что сайт будет работать бесперебойно, 
-                или что предоставленные модели ботов будут абсолютно точными в контексте динамически 
-                меняющегося рынка технологий в Италии и странах ЕС.
+                Usługi oraz wszystkie materiały w witrynie są dostarczane na zasadzie „tak, jak są” (as is). 
+                Nie udzielamy żadnych gwarancji, że witryna będzie działać nieprzerwanie, 
+                lub że dostarczone modele botów będą absolutnie dokładne w kontekście dynamicznie 
+                zmieniającego się rynku technologii w Polsce i krajach UE.
             </p>
             <p data-aos="fade-up">
-                Компания не несет ответственности за любые прямые или косвенные
-                убытки, возникшие в результате использования 
-                или невозможности использования инструментов платформы <strong><?= $domainTitle ?></strong>. 
-                Это также относится к контенту сторонних библиотек и API, ссылки на которые 
-                могут быть размещены на нашем сайте.
-            </p>
-
-            <h2 data-aos="fade-up">5. Изменения в Условиях использования</h2>
-            <p data-aos="fade-up">
-                Мы оставляем за собой право в любое время изменять настоящие Условия. 
-                Все изменения вступают в силу с момента их публикации. 
-                Ваше дальнейшее использование сайта <strong><?= $fullDomain ?></strong> после внесения 
-                изменений означает ваше автоматическое согласие с новой редакцией Условий.
+                Firma nie ponosi odpowiedzialności za jakiekolwiek bezpośrednie lub pośrednie 
+                straty wynikające z korzystania 
+                lub braku możliwości korzystania z narzędzi platformy <strong><?= $domainTitle ?></strong>. 
+                Dotyczy to również treści bibliotek zewnętrznych i API, do których linki 
+                mogą znajdować się w naszej witrynie.
             </p>
 
-            <h2 data-aos="fade-up">6. Разрешение споров</h2>
+            <h2 data-aos="fade-up">5. Zmiany w Warunkach korzystania</h2>
             <p data-aos="fade-up">
-                Все споры и разногласия стороны будут стремиться разрешить путем конструктивных переговоров.
-                В случае если согласие не будет достигнуто, спор подлежит рассмотрению в соответствии 
-                с действующим законодательством по месту нахождения офиса Компании в <strong>Италии</strong>.
+                Zastrzegamy sobie prawo do zmiany niniejszych Warunków w dowolnym momencie. 
+                Wszelkie zmiany wchodzą w życie z chwilą ich opublikowania. 
+                Dalsze korzystanie z witryny <strong><?= $fullDomain ?></strong> po wprowadzeniu 
+                zmian oznacza automatyczną akceptację nowej wersji Warunków.
             </p>
 
-            <h2 data-aos="fade-up">7. Контактная информация</h2>
+            <h2 data-aos="fade-up">6. Rozstrzyganie sporów</h2>
             <p data-aos="fade-up">
-                Если у вас возникли вопросы, связанные с настоящими Условиями,
-                пожалуйста, свяжитесь с нами:
+                Strony będą dążyć do rozstrzygania wszelkich sporów i nieporozumień na drodze konstruktywnych negocjacji. 
+                W przypadku nieosiągnięcia porozumienia, spór podlega rozpatrzeniu zgodnie 
+                z obowiązującymi przepisami prawa właściwego dla siedziby Firmy w <strong>Polsce</strong>.
+            </p>
+
+            <h2 data-aos="fade-up">7. Informacje kontaktowe</h2>
+            <p data-aos="fade-up">
+                W przypadku pytań dotyczących niniejszych Warunków, 
+                prosimy o kontakt:
                 <br><br>
                 Email: <a href="mailto:support@<?= $fullDomain ?>" class="text-link">support@<?= $fullDomain ?></a><br>
-                Телефон: <a href="tel:+390697638374" class="text-link">+39 06 9763 8374</a><br>
-                Адрес: Via dei Condotti, 10, 00187 Roma RM, Italy
+                Telefon: <a href="tel:+48221074851" class="text-link">+48 22 107 48 51</a><br>
+                Adres: ul. Marszałkowska 126, 00-008 Warszawa, Polska
             </p>
         </div>
     </section>
@@ -172,23 +172,22 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <?= $domainTitle ?>
                 </a>
                 <p class="footer__description">
-                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
-                    экосистем.
+                    Projektujemy rozwiązania, które zmieniają zasady gry. Od prostych interfejsów czatowych po złożone ekosystemy neuronowe.
                 </p>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
+                <h4 class="footer__title">Nawigacja</h4>
                 <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#capabilities">Возможности</a></li>
-                    <li><a href="./#process">Процесс</a></li>
-                    <li><a href="./#blog">Блог</a></li>
+                    <li><a href="./#hero">Główna</a></li>
+                    <li><a href="./#capabilities">Możliwości</a></li>
+                    <li><a href="./#process">Proces</a></li>
+                    <li><a href="./#blog">Blog</a></li>
                 </ul>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
+                <h4 class="footer__title">Dokumenty</h4>
                 <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
@@ -201,46 +200,41 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
+                <h4 class="footer__title">Kontakt</h4>
                 <ul class="footer__contacts">
                     <li>
-                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        <a href="tel:+48221074851">+48 22 107 48 51</a>
                     </li>
                     <li>
-                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
-                            <?= $fullDomain ?>
-                        </a>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
                     </li>
                     <li>
-                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                        <span>ul. Marszałkowska 126, 00-008 Warszawa, Polska</span>
                     </li>
                 </ul>
             </div>
         </div>
         <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Платформа доступна в Европе.
-            </p>
+            <p>&copy; 2026 <?= $domainTitle ?>. Platforma dostępna w Europie.</p>
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu">
     <nav class="mobile-nav">
         <ul>
-            <li><a href="./#hero">Главная</a></li>
-            <li><a href="./#capabilities">Возможности</a></li>
-            <li><a href="./#process">Процесс</a></li>
-            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#hero">Główna</a></li>
+            <li><a href="./#capabilities">Możliwości</a></li>
+            <li><a href="./#process">Proces</a></li>
+            <li><a href="./#blog">Blog</a></li>
             <li><a href="./#faq">FAQ</a></li>
-            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Kontakt</a></li>
         </ul>
     </nav>
 </div>
 
 <div id="cookie-popup" class="cookie-popup">
     <div class="cookie-popup__content">
-        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
-                политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+        <p>Ta strona używa plików cookies w celu poprawy działania. Więcej szczegółów w naszej <a href="./cookies.php">Polityce Cookies</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Akceptuj</button>
     </div>
 </div>
 <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>

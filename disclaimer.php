@@ -12,13 +12,13 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
 ?>
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+        <?= $domainTitle ?> — Sztuka tworzenia asystentów AI
     </title>
 <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
@@ -43,16 +43,16 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
             <nav class="nav" id="nav">
                 <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
-                    <li><a href="./#process" class="nav__link">Процесс</a></li>
-                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#hero" class="nav__link">Główna</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Możliwości</a></li>
+                    <li><a href="./#process" class="nav__link">Proces</a></li>
+                    <li><a href="./#blog" class="nav__link">Blog</a></li>
                     <li><a href="./#faq" class="nav__link">FAQ</a></li>
                 </ul>
             </nav>
 
             <a href="./#contact" class="btn btn--outline header__btn">
-                <span>Связаться</span>
+                <span>Kontakt</span>
             </a>
 
             <button class="burger" id="burger" aria-label="Menu">
@@ -63,53 +63,53 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 <main>
     <section class="pages">
         <div class="container">
-            <h1 data-aos="fade-up">Отказ от ответственности (Дисклеймер)</h1>
+            <h1 data-aos="fade-up">Zastrzeżenie (Disclaimer)</h1>
 
             <p data-aos="fade-up" data-aos-delay="100">
-                <strong>Общая информация:</strong> Все материалы, технические обзоры и сведения,
-                опубликованные на платформе <strong><?= $domainTitle ?></strong>, носят исключительно
-                информационно-ознакомительный характер. Они не являются и не должны
-                рассматриваться как профессиональный технический аудит, юридический совет по защите данных, 
-                публичная оферта или призыв к автоматизации критически важных бизнес-процессов без предварительного тестирования.
+                <strong>Informacje ogólne:</strong> Wszystkie materiały, recenzje techniczne i dane 
+                publikowane na platformie <strong><?= $domainTitle ?></strong> mają charakter wyłącznie 
+                informacyjno-edukacyjny. Nie stanowią one i nie powinny być 
+                traktowane jako profesjonalny audyt techniczny, porada prawna w zakresie ochrony danych, 
+                oferta publiczna ani wezwanie do automatyzacji krytycznych procesów biznesowych bez uprzednich testów.
             </p>
 
             <p data-aos="fade-up" data-aos-delay="200">
-                <strong>Отсутствие гарантий:</strong> Команда <strong><?= $domainTitle ?></strong> не дает никаких гарантий
-                относительно безошибочной работы нейросетевых моделей, полноты или актуальности представленных в блоге
-                кодов и алгоритмов. Любые упоминания эффективности AI-ассистентов, программ пассивного дохода через ботов или прошлых
-                результатов внедрения не гарантируют аналогичных показателей в будущем. 
-                Индивидуальные итоги вашей деятельности зависят от множества факторов, включая технические условия в Италии и ЕС, и могут существенно
-                отличиться от приведенных кейсов.
+                <strong>Brak gwarancji:</strong> Zespół <strong><?= $domainTitle ?></strong> nie udziela żadnych gwarancji 
+                dotyczących bezbłędnego działania modeli neuronowych, kompletności ani aktualności prezentowanych na blogu 
+                kodów i algorytmów. Wszelkie wzmianki o skuteczności asystentów AI, programach dochodu pasywnego poprzez boty czy dotychczasowych 
+                wynikach wdrożeń nie gwarantują podobnych wskaźników w przyszłości. 
+                Indywidualne rezultaty Państwa działalności zależą od wielu czynników, w tym warunków technicznych w Polsce i UE, i mogą istotnie 
+                odbiegać od przedstawionych przypadków.
             </p>
 
             <p data-aos="fade-up" data-aos-delay="300">
-                <strong>Ограничение ответственности:</strong> Администрация сайта <strong><?= $fullDomain ?></strong>,
-                его владельцы и аффилированные лица не несут ответственности за
-                любые прямые или косвенные убытки, сбои в работе API или действия,
-                предпринятые вами на основе информации с этого ресурса. Вся
-                ответственность за использование предложенных методологий и возможные последствия
-                для вашей цифровой инфраструктуры лежит исключительно на пользователе. Контент платформы <strong><?= $domainTitle ?></strong> собирается из
-                источников, которые считаются надежными и актуальными на момент публикации.
+                <strong>Ograniczenie odpowiedzialności:</strong> Administracja strony <strong><?= $fullDomain ?></strong>, 
+                jej właściciele i podmioty powiązane nie ponoszą odpowiedzialności za 
+                jakiekolwiek bezpośrednie lub pośrednie straty, awarie w działaniu API lub działania 
+                podjęte przez Państwa na podstawie informacji z tego zasobu. Pełna 
+                odpowiedzialność za korzystanie z zaproponowanych metodologii i możliwe konsekwencje 
+                dla Państwa infrastruktury cyfrowej spoczywa wyłącznie na użytkowniku. Treści platformy <strong><?= $domainTitle ?></strong> są gromadzone ze 
+                źródeł uznawanych za wiarygodne i aktualne w momencie publikacji.
             </p>
 
             <p data-aos="fade-up" data-aos-delay="400">
-                <strong>Предупреждение о рисках:</strong> Любая деятельность, связанная с интеграцией 
-                искусственного интеллекта в бизнес-логику или инвестиции в новые технологические проекты, сопряжена с
-                высоким уровнем риска. Перед принятием
-                любых важных стратегических решений мы настоятельно рекомендуем провести
-                собственное техническое исследование и проконсультироваться с квалифицированным
-                независимым специалистом в области кибербезопасности.
+                <strong>Ostrzeżenie o ryzyku:</strong> Każda działalność związana z integracją 
+                sztucznej inteligencji w logikę biznesową lub inwestycje w nowe projekty technologiczne wiąże się z 
+                wysokim poziomem ryzyka. Przed podjęciem 
+                jakichkolwiek ważnych decyzji strategicznych stanowczo zalecamy przeprowadzenie 
+                własnego badania technicznego i skonsultowanie się z wykwalifikowanym 
+                niezależnym specjalistą w dziedzinie cyberbezpieczeństwa.
             </p>
 
             <p data-aos="fade-up" data-aos-delay="500">
-                <strong>Подтверждение пользователя:</strong> Продолжая использовать
-                сайт <strong><?= $domainTitle ?></strong>, вы подтверждаете, что вам исполнилось 18 лет, вы
-                действуете по собственной воле, полностью осознаете и принимаете все
-                упомянутые риски и условия данного отказа от ответственности.
+                <strong>Potwierdzenie użytkownika:</strong> Kontynuując korzystanie ze 
+                strony <strong><?= $domainTitle ?></strong>, potwierdzają Państwo, że ukończyli 18 lat, 
+                działają z własnej woli, w pełni rozumieją i akceptują wszystkie 
+                wymienione ryzyka oraz warunki niniejszego zastrzeżenia.
             </p>
 
             <div class="pages-footer" style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(217, 197, 178, 0.1);" data-aos="fade-in">
-                <p style="font-size: 0.9rem; opacity: 0.5;">Последнее обновление: Февраль 2026</p>
+                <p style="font-size: 0.9rem; opacity: 0.5;">Ostatnia aktualizacja: Luty 2026</p>
             </div>
         </div>
     </section>
@@ -124,23 +124,22 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <?= $domainTitle ?>
                 </a>
                 <p class="footer__description">
-                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
-                    экосистем.
+                    Tworzymy rozwiązania, które zmieniają zasady gry. Od prostych interfejsów czatowych po złożone ekosystemy neuronowe.
                 </p>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
+                <h4 class="footer__title">Nawigacja</h4>
                 <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#capabilities">Возможности</a></li>
-                    <li><a href="./#process">Процесс</a></li>
-                    <li><a href="./#blog">Блог</a></li>
+                    <li><a href="./#hero">Główna</a></li>
+                    <li><a href="./#capabilities">Możliwości</a></li>
+                    <li><a href="./#process">Proces</a></li>
+                    <li><a href="./#blog">Blog</a></li>
                 </ul>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
+                <h4 class="footer__title">Dokumenty</h4>
                 <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
@@ -153,46 +152,41 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
+                <h4 class="footer__title">Kontakt</h4>
                 <ul class="footer__contacts">
                     <li>
-                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        <a href="tel:+48221074851">+48 22 107 48 51</a>
                     </li>
                     <li>
-                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
-                            <?= $fullDomain ?>
-                        </a>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
                     </li>
                     <li>
-                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                        <span>ul. Marszałkowska 126, 00-008 Warszawa, Polska</span>
                     </li>
                 </ul>
             </div>
         </div>
         <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Платформа доступна в Европе.
-            </p>
+            <p>&copy; 2026 <?= $domainTitle ?>. Platforma dostępna w Europie.</p>
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu">
     <nav class="mobile-nav">
         <ul>
-            <li><a href="./#hero">Главная</a></li>
-            <li><a href="./#capabilities">Возможности</a></li>
-            <li><a href="./#process">Процесс</a></li>
-            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#hero">Główna</a></li>
+            <li><a href="./#capabilities">Możliwości</a></li>
+            <li><a href="./#process">Proces</a></li>
+            <li><a href="./#blog">Blog</a></li>
             <li><a href="./#faq">FAQ</a></li>
-            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Kontakt</a></li>
         </ul>
     </nav>
 </div>
 
 <div id="cookie-popup" class="cookie-popup">
     <div class="cookie-popup__content">
-        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
-                политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+        <p>Ta strona używa plików cookies w celu poprawy działania. Więcej szczegółów w naszej <a href="./cookies.php">Polityce Cookies</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Akceptuj</button>
     </div>
 </div>
 <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>

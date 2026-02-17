@@ -12,13 +12,13 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
 ?>
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+        <?= $domainTitle ?> — Sztuka tworzenia asystentów AI
     </title>
 <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
@@ -43,16 +43,16 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
             <nav class="nav" id="nav">
                 <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
-                    <li><a href="./#process" class="nav__link">Процесс</a></li>
-                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#hero" class="nav__link">Główna</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Możliwości</a></li>
+                    <li><a href="./#process" class="nav__link">Proces</a></li>
+                    <li><a href="./#blog" class="nav__link">Blog</a></li>
                     <li><a href="./#faq" class="nav__link">FAQ</a></li>
                 </ul>
             </nav>
 
             <a href="./#contact" class="btn btn--outline header__btn">
-                <span>Связаться</span>
+                <span>Kontakt</span>
             </a>
 
             <button class="burger" id="burger" aria-label="Menu">
@@ -63,12 +63,12 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 <main>
     <section class="pages">
         <div class="container">
-            <h1 data-aos="fade-up">Контактная информация</h1>
+            <h1 data-aos="fade-up">Informacje kontaktowe</h1>
 
             <p class="pages__subtitle" data-aos="fade-up" data-aos-delay="100">
-                Мы всегда открыты для новых проектов и профессиональных дискуссий в сфере AI. 
-                Свяжитесь с командой <strong><?= $domainTitle ?></strong> любым удобным для вас способом. 
-                Наши специалисты в Риме готовы ответить на ваши вопросы по будням с 09:00 до 18:00 (CET).
+                Jesteśmy zawsze otwarci на nowe projekty i profesjonalne dyskusje w dziedzinie AI. 
+                Skontaktuj się z zespołem <strong><?= $domainTitle ?></strong> w dogodny dla Ciebie sposób. 
+                Nasi specjaliści w Warszawie są gotowi odpowiedzieć na Twoje pytania w dni robocze od 09:00 do 18:00 (CET).
             </p>
 
             <div class="contact-cards">
@@ -76,8 +76,8 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <div class="contact-card__icon">
                         <i class="fas fa-envelope"></i>
                     </div>
-                    <h2>Пишите нам</h2>
-                    <p>Для технических вопросов, предложений и запросов на интеграцию AI:</p>
+                    <h2>Napisz do nas</h2>
+                    <p>W przypadku pytań technicznych, propozycji i zapytań o integrację AI:</p>
                     <a href="mailto:support@<?= $fullDomain ?>" class="contact-link">support@<?= $fullDomain ?></a>
                 </div>
 
@@ -85,29 +85,29 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <div class="contact-card__icon">
                         <i class="fas fa-phone"></i>
                     </div>
-                    <h2>Звоните</h2>
-                    <p>Прямая линия экспертной поддержки и консультаций по ботам:</p>
-                    <a href="tel:+390697638374" class="contact-link">+39 06 9763 8374</a>
+                    <h2>Zadzwoń</h2>
+                    <p>Bezpośrednia linia wsparcia eksperckiego i konsultacji w zakresie botów:</p>
+                    <a href="tel:+48221074851" class="contact-link">+48 22 107 48 51</a>
                 </div>
 
                 <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
                     <div class="contact-card__icon">
                         <i class="fas fa-location-dot"></i>
                     </div>
-                    <h2>Наш офис</h2>
-                    <p>Штаб-квартира проекта <?= $domainTitle ?> расположена по адресу:</p>
+                    <h2>Nasze biuro</h2>
+                    <p>Siedziba projektu <?= $domainTitle ?> znajduje się pod adresem:</p>
                     <address class="contact-address">
-                        Via dei Condotti, 10,<br>
-                        00187 Roma RM,<br>
-                        Italy
+                        ul. Marszałkowska 126,<br>
+                        00-008 Warszawa,<br>
+                        Polska
                     </address>
                 </div>
             </div>
 
             <div class="contact-extra" data-aos="fade-up" data-aos-delay="500">
                 <p>
-                    Вы также можете воспользоваться формой обратной связи на 
-                    <a href="./#contact" class="text-link">главной странице</a> для мгновенной отправки запроса в нашу систему.
+                    Możesz również skorzystać z formularza kontaktowego na 
+                    <a href="./#contact" class="text-link">stronie głównej</a>, aby błyskawicznie wysłać zgłoszenie do naszego systemu.
                 </p>
             </div>
         </div>
@@ -123,23 +123,22 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <?= $domainTitle ?>
                 </a>
                 <p class="footer__description">
-                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
-                    экосистем.
+                    Tworzymy rozwiązania, które zmieniają zasady gry. Od prostych interfejsów czatowych po złożone ekosystemy neuronowe.
                 </p>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
+                <h4 class="footer__title">Nawigacja</h4>
                 <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#capabilities">Возможности</a></li>
-                    <li><a href="./#process">Процесс</a></li>
-                    <li><a href="./#blog">Блог</a></li>
+                    <li><a href="./#hero">Główna</a></li>
+                    <li><a href="./#capabilities">Możliwości</a></li>
+                    <li><a href="./#process">Proces</a></li>
+                    <li><a href="./#blog">Blog</a></li>
                 </ul>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
+                <h4 class="footer__title">Dokumenty</h4>
                 <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
@@ -152,46 +151,41 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
+                <h4 class="footer__title">Kontakt</h4>
                 <ul class="footer__contacts">
                     <li>
-                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        <a href="tel:+48221074851">+48 22 107 48 51</a>
                     </li>
                     <li>
-                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
-                            <?= $fullDomain ?>
-                        </a>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
                     </li>
                     <li>
-                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                        <span>ul. Marszałkowska 126, 00-008 Warszawa, Polska</span>
                     </li>
                 </ul>
             </div>
         </div>
         <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Платформа доступна в Европе.
-            </p>
+            <p>&copy; 2026 <?= $domainTitle ?>. Platforma dostępna w Europie.</p>
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu">
     <nav class="mobile-nav">
         <ul>
-            <li><a href="./#hero">Главная</a></li>
-            <li><a href="./#capabilities">Возможности</a></li>
-            <li><a href="./#process">Процесс</a></li>
-            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#hero">Główna</a></li>
+            <li><a href="./#capabilities">Możliwości</a></li>
+            <li><a href="./#process">Proces</a></li>
+            <li><a href="./#blog">Blog</a></li>
             <li><a href="./#faq">FAQ</a></li>
-            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Kontakt</a></li>
         </ul>
     </nav>
 </div>
 
 <div id="cookie-popup" class="cookie-popup">
     <div class="cookie-popup__content">
-        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
-                политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+        <p>Ta strona używa plików cookies w celu poprawy działania. Więcej szczegółów w naszej <a href="./cookies.php">Polityce Cookies</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Akceptuj</button>
     </div>
 </div>
 <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>

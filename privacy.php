@@ -12,13 +12,13 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
 ?>
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+        <?= $domainTitle ?> — Sztuka tworzenia asystentów AI
     </title>
 <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
@@ -43,16 +43,16 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
             <nav class="nav" id="nav">
                 <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
-                    <li><a href="./#process" class="nav__link">Процесс</a></li>
-                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#hero" class="nav__link">Główna</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Możliwości</a></li>
+                    <li><a href="./#process" class="nav__link">Proces</a></li>
+                    <li><a href="./#blog" class="nav__link">Blog</a></li>
                     <li><a href="./#faq" class="nav__link">FAQ</a></li>
                 </ul>
             </nav>
 
             <a href="./#contact" class="btn btn--outline header__btn">
-                <span>Связаться</span>
+                <span>Kontakt</span>
             </a>
 
             <button class="burger" id="burger" aria-label="Menu">
@@ -63,107 +63,88 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 <main>
     <section class="pages">
         <div class="container">
-            <h1 data-aos="fade-up">Политика конфиденциальности</h1>
+            <h1 data-aos="fade-up">Polityka prywatności</h1>
 
             <p data-aos="fade-up" data-aos-delay="100">
-                Политика конфиденциальности распространяется на персональные данные,
-                предоставляемые клиентами <strong><?= $domainTitle ?></strong>, как для оказания услуг по
-                разработке AI-решений и ботов, так и для других взаимодействий в электронном
-                формате, а также при участии клиентов в экспертных программах, оказывая
-                техническую поддержку и информационное сопровождение в сфере автоматизации.
+                Polityka prywatności dotyczy danych osobowych przekazywanych przez klientów <strong><?= $domainTitle ?></strong>, zarówno w celu świadczenia usług projektowania rozwiązań AI i botów, jak i w ramach innych interakcji w formacie elektronicznym, a także podczas uczestnictwa klientów w programach eksperckich, świadczenia wsparcia technicznego i informacyjnego w obszarze automatyzacji.
             </p>
 
             <p data-aos="fade-up" data-aos-delay="150">
-                <strong><?= $domainTitle ?></strong> оставляет за собой право вносить изменения и дополнения
-                в действующие положения Политики конфиденциальности. Эти изменения будут иметь приоритет над текущими
-                положениями. Обратите внимание, что наши ресурсы могут содержать ссылки на сторонние сервисы (например, API нейросетей), которые имеют свои
-                собственные положения. В таких случаях <strong><?= $domainTitle ?></strong> не несет ответственности за содержание и соблюдение
-                конфиденциальности любой сторонней компании. Предоставляя свои данные, вы даете полное согласие
-                на их обработку способами, предусмотренными настоящей Политикой.
+                <strong><?= $domainTitle ?></strong> zastrzega sobie prawo do wprowadzania zmian i uzupełnień w obowiązujących postanowieniach Polityki prywatności. Zmiany te będą miały priorytet nad obecnymi zapisami. Należy pamiętać, że nasze zasoby mogą zawierać linki do serwisów zewnętrznych (np. API sieci neuronowych), które posiadają własne regulacje. W takich przypadkach <strong><?= $domainTitle ?></strong> nie ponosi odpowiedzialności za treści oraz przestrzeganie prywatności przez firmy trzecie. Przekazując swoje dane, wyrażasz pełną zgodę na ich przetwarzanie w sposób przewidziany w niniejszej Polityce.
             </p>
 
-            <h2 data-aos="fade-up">Порядок сбора, хранения и уничтожения персональных данных</h2>
+            <h2 data-aos="fade-up">Zasady gromadzenia, przechowywania i usuwania danych osobowych</h2>
             <p data-aos="fade-up">
-                <strong><?= $domainTitle ?></strong> собирает персональные данные только с согласия
-                пользователя и исключительно для предоставления качественных услуг: доступа к платформе разработки,
-                обучения AI-моделей, получения аналитики по диалогам и внедрения инноваций. Для
-                предотвращения утечки данных мы используем полный комплекс мер информационной безопасности, включая современные протоколы шифрования и стандарты ЕС.
+                <strong><?= $domainTitle ?></strong> gromadzi dane osobowe wyłącznie za zgodą użytkownika i jedynie w celu świadczenia wysokiej jakości usług: dostępu do platformy deweloperskiej, trenowania modeli AI, otrzymywania analityki dialogów oraz wdrażania innowacji. Aby zapobiec wyciekom danych, stosujemy kompleksowy zestaw środków bezpieczeństwa informacji, w tym nowoczesne protokoły szyfrowania i standardy UE.
             </p>
 
             <p data-aos="fade-up">
-                Максимальный срок хранения персональных данных составляет 75
-                лет с даты получения информации. В остальных случаях компания хранит данные клиента до
-                завершения своей деятельности или до момента официального отзыва согласия пользователем.
+                Maksymalny okres przechowywania danych osobowych wynosi 75 lat od daty otrzymania informacji. W pozostałych przypadkach firma przechowuje dane klienta do czasu zakończenia swojej działalności lub do momentu oficjalnego wycofania zgody przez użytkownika.
             </p>
 
             <p data-aos="fade-up">
-                Уничтожение, обезличивание или блокирование данных осуществляется для исключения возможности
-                их дальнейшей обработки, если цель сбора была достигнута или по запросу клиента.
+                Zniszczenie, anonimizacja lub blokowanie danych odbywa się w celu wykluczenia możliwości ich dalszego przetwarzania, jeżeli cel ich zebrania został osiągnięty lub na żądanie klienta.
             </p>
 
             <p data-aos="fade-up">
-                <strong><?= $domainTitle ?></strong> собирает данные в следующих категориях:
+                <strong><?= $domainTitle ?></strong> zbiera dane w następujących kategoriach:
             </p>
 
-            <h2 data-aos="fade-up">Техническая информация:</h2>
+            <h2 data-aos="fade-up">Informacje techniczne:</h2>
             <ul class="pages__list" data-aos="fade-up">
-                <li>время доступа и IP-адрес;</li>
-                <li>источники обращения на интернет-ресурс <strong><?= $fullDomain ?></strong>;</li>
-                <li>интернет-страницы, посещаемые пользователем;</li>
-                <li>просмотры информационных блоков о технологиях;</li>
-                <li>иная техническая информация, предоставляемая браузером;</li>
-                <li>номер телефона (в случае звонка по контактам, указанным на сайте).</li>
+                <li>czas dostępu i adres IP;</li>
+                <li>źródła wejść na zasób internetowy <strong><?= $fullDomain ?></strong>;</li>
+                <li>strony internetowe odwiedzane przez użytkownika;</li>
+                <li>odsłony bloków informacyjnych o technologiach;</li>
+                <li>inne informacje techniczne przekazywane przez przeglądarkę;</li>
+                <li>numer telefonu (w przypadku połączenia na numery kontaktowe podane w serwisie).</li>
             </ul>
 
             <p data-aos="fade-up">
-                При регистрации или заполнении форм обратной связи мы собираем информацию, 
-                необходимую для аутентификации и персонализации AI-сервисов:
+                Podczas rejestracji lub wypełniania formularzy kontaktowych zbieramy informacje niezbędne do uwierzytelnienia i personalizacji usług AI:
             </p>
             <ul class="pages__list" data-aos="fade-up">
-                <li>имя пользователя;</li>
-                <li>e-mail и номер телефона для оперативной связи;</li>
+                <li>nazwa użytkownika;</li>
+                <li>e-mail i numer telefonu do szybkiego kontaktu;</li>
             </ul>
 
-            <h2 data-aos="fade-up">Информация о действиях пользователя:</h2>
+            <h2 data-aos="fade-up">Informacje o działaniach użytkownika:</h2>
             <ul class="pages__list" data-aos="fade-up">
-                <li>информация о соглашениях на разработку ботов между клиентом и <strong><?= $domainTitle ?></strong>;</li>
-                <li>данные о запросах, отправленных через формы на сайте;</li>
-                <li>сведения о полученных консультациях по внедрению нейросетей;</li>
-                <li>произведенные платежи и иная финансовая информация, предусмотренная законодательством Италии и ЕС.</li>
+                <li>informacje o umowach na projektowanie botów między klientem a <strong><?= $domainTitle ?></strong>;</li>
+                <li>dane o zapytaniach przesłanych za pośrednictwem formularzy na stronie;</li>
+                <li>informacje o uzyskanych konsultacjach dotyczących wdrażania sieci neuronowych;</li>
+                <li>dokonane płatności i inne informacje finansowe przewidziane przez prawo Polski i UE.</li>
             </ul>
 
-            <h2 data-aos="fade-up">Цели обработки персональных данных клиентов:</h2>
+            <h2 data-aos="fade-up">Cele przetwarzania danych osobowych klientów:</h2>
             <ul class="pages__list" data-aos="fade-up">
-                <li>предоставление услуг по созданию ботов и доступа к AI-аналитике;</li>
-                <li>учет пожеланий при разработке новых архитектур нейросетей;</li>
-                <li>информирование об обновлениях моделей и новых материалах в блоге;</li>
-                <li>обеспечение качественной экспертной поддержки на всех этапах.</li>
+                <li>świadczenie usług tworzenia botów i dostępu do analityki AI;</li>
+                <li>uwzględnianie preferencji przy projektowaniu nowych architektur sieci neuronowych;</li>
+                <li>informowanie o aktualizacjach modeli i nowych materiałach na blogu;</li>
+                <li>zapewnienie profesjonalnego wsparcia eksperckiego na wszystkich etapach.</li>
             </ul>
 
             <h2 data-aos="fade-up">
-                <strong><?= $domainTitle ?></strong> не предоставляет данные клиентов третьим лицам, за исключением:
+                <strong><?= $domainTitle ?></strong> nie udostępnia danych klientów osobom trzecim, z wyjątkiem:
             </h2>
             <ul class="pages__list" data-aos="fade-up">
-                <li>получения прямого согласия пользователя на такую передачу;</li>
-                <li>по требованию компетентных органов Италии в соответствии с законодательством;</li>
-                <li>случаев стратегического слияния или поглощения технологической платформы.</li>
+                <li>uzyskania wyraźnej zgody użytkownika na takie udostępnienie;</li>
+                <li>żądania właściwych organów Rzeczypospolitej Polskiej zgodnie z przepisami prawa;</li>
+                <li>przypadków strategicznego połączenia lub przejęcia platformy technologicznej.</li>
             </ul>
 
-            <h2 data-aos="fade-up">Использование файлов cookie и точечных маркеров</h2>
+            <h2 data-aos="fade-up">Użycie plików cookie i markerów punktowych</h2>
             <p data-aos="fade-up">
-                Файлы cookie позволяют нам анализировать трафик и сохранять ваши предпочтения (например, настройки региона Италия), 
-                чтобы сделать использование <strong><?= $fullDomain ?></strong> максимально эффективным. Точечные маркеры 
-                используются для статистического анализа посещений нашего блога. Вы можете в любое время отключить Cookies в настройках своего браузера.
+                Pliki cookie pozwalają nam analizować ruch i zapisywać Twoje preferencje (np. ustawienia regionalne dla Polski), aby korzystanie z <strong><?= $fullDomain ?></strong> było jak najbardziej efektywne. Markery punktowe są używane do analizy statystycznej odwiedzin naszego bloga. W każdej chwili możesz wyłączyć pliki cookie w ustawieniach swojej przeglądarki.
             </p>
 
-            <h2 data-aos="fade-up">Права пользователя в отношении персональных данных</h2>
+            <h2 data-aos="fade-up">Prawa użytkownika w odniesieniu do danych osobowych</h2>
             <p data-aos="fade-up">
-                Если вы хотите отредактировать свои данные или полностью прекратить их обработку в соответствии с нормами GDPR, 
-                пожалуйста, свяжитесь с командой <strong><?= $domainTitle ?></strong> по адресу: 
+                Jeśli chcesz edytować swoje dane lub całkowicie zaprzestać ich przetwarzania zgodnie z normami RODO, skontaktuj się z zespołem <strong><?= $domainTitle ?></strong> pod adresem: 
                 <br><br>
                 Email: <a href="mailto:support@<?= $fullDomain ?>" class="text-link">support@<?= $fullDomain ?></a><br>
-                Телефон: <a href="tel:+390697638374" class="text-link">+39 06 9763 8374</a><br>
-                Адрес: Via dei Condotti, 10, 00187 Roma RM, Italy
+                Telefon: <a href="tel:+48221074851" class="text-link">+48 22 107 48 51</a><br>
+                Adres: ul. Marszałkowska 126, 00-008 Warszawa, Polska
             </p>
         </div>
     </section>
@@ -178,23 +159,22 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <?= $domainTitle ?>
                 </a>
                 <p class="footer__description">
-                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
-                    экосистем.
+                    Tworzymy rozwiązania, które zmieniają zasady gry. Od prostych interfejsów czatowych po złożone ekosystemy neuronowe.
                 </p>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
+                <h4 class="footer__title">Nawigacja</h4>
                 <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#capabilities">Возможности</a></li>
-                    <li><a href="./#process">Процесс</a></li>
-                    <li><a href="./#blog">Блог</a></li>
+                    <li><a href="./#hero">Główna</a></li>
+                    <li><a href="./#capabilities">Możliwości</a></li>
+                    <li><a href="./#process">Proces</a></li>
+                    <li><a href="./#blog">Blog</a></li>
                 </ul>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
+                <h4 class="footer__title">Dokumenty</h4>
                 <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
@@ -207,46 +187,41 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
+                <h4 class="footer__title">Kontakt</h4>
                 <ul class="footer__contacts">
                     <li>
-                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        <a href="tel:+48221074851">+48 22 107 48 51</a>
                     </li>
                     <li>
-                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
-                            <?= $fullDomain ?>
-                        </a>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
                     </li>
                     <li>
-                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                        <span>ul. Marszałkowska 126, 00-008 Warszawa, Polska</span>
                     </li>
                 </ul>
             </div>
         </div>
         <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Платформа доступна в Европе.
-            </p>
+            <p>&copy; 2026 <?= $domainTitle ?>. Platforma dostępna w Europie.</p>
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu">
     <nav class="mobile-nav">
         <ul>
-            <li><a href="./#hero">Главная</a></li>
-            <li><a href="./#capabilities">Возможности</a></li>
-            <li><a href="./#process">Процесс</a></li>
-            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#hero">Główna</a></li>
+            <li><a href="./#capabilities">Możliwości</a></li>
+            <li><a href="./#process">Proces</a></li>
+            <li><a href="./#blog">Blog</a></li>
             <li><a href="./#faq">FAQ</a></li>
-            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Kontakt</a></li>
         </ul>
     </nav>
 </div>
 
 <div id="cookie-popup" class="cookie-popup">
     <div class="cookie-popup__content">
-        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
-                политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+        <p>Ta strona używa plików cookies w celu poprawy działania. Więcej informacji znajdziesz w naszej <a href="./cookies.php">Polityce Cookies</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Akceptuj</button>
     </div>
 </div>
 <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>

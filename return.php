@@ -12,13 +12,13 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
 ?>
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Искусство создания AI-ассистентов
+        <?= $domainTitle ?> — Sztuka tworzenia asystentów AI
     </title>
 <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3C!-- AI Core Symbol --%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9C5B2'/%3E%3C!-- Data Orbit Ring --%3E%3Cpath d='M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C46.36 58 58 46.36 58 32' stroke='%23D9C5B2' stroke-width='4' stroke-linecap='round' fill='none' stroke-dasharray='15 25'/%3E%3C/svg%3E">
@@ -43,16 +43,16 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 
             <nav class="nav" id="nav">
                 <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#capabilities" class="nav__link">Возможности</a></li>
-                    <li><a href="./#process" class="nav__link">Процесс</a></li>
-                    <li><a href="./#blog" class="nav__link">Блог</a></li>
+                    <li><a href="./#hero" class="nav__link">Główna</a></li>
+                    <li><a href="./#capabilities" class="nav__link">Możliwości</a></li>
+                    <li><a href="./#process" class="nav__link">Proces</a></li>
+                    <li><a href="./#blog" class="nav__link">Blog</a></li>
                     <li><a href="./#faq" class="nav__link">FAQ</a></li>
                 </ul>
             </nav>
 
             <a href="./#contact" class="btn btn--outline header__btn">
-                <span>Связаться</span>
+                <span>Kontakt</span>
             </a>
 
             <button class="burger" id="burger" aria-label="Menu">
@@ -63,93 +63,93 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
 <main>
     <section class="pages">
         <div class="container">
-            <h1 data-aos="fade-up">Политика возврата средств</h1>
+            <h1 data-aos="fade-up">Polityka zwrotów</h1>
             
-            <h2 data-aos="fade-up">Условия для оформления возврата</h2>
+            <h2 data-aos="fade-up">Warunki dokonania zwrotu</h2>
             <p data-aos="fade-up" data-aos-delay="100">
-                Вы можете претендовать на полный или частичный возврат средств в
-                следующих ситуациях:
+                Możesz ubiegać się o pełny lub częściowy zwrot środków w 
+                następujących sytuacjach:
             </p>
             <ul class="pages__list" data-aos="fade-up" data-aos-delay="150">
                 <li>
-                    <strong>Несоответствие функционала:</strong> Если возможности
-                    предоставленной AI-платформы или инструментов разработки ботов существенно отличаются от описания,
-                    заявленного на сайте <strong><?= $domainTitle ?></strong> на момент покупки.
+                    <strong>Niezgodność funkcjonalności:</strong> Jeśli możliwości 
+                    dostarczonej platformy AI lub narzędzi deweloperskich istotnie różnią się od opisu 
+                    zamieszczonego w serwisie <strong><?= $domainTitle ?></strong> w momencie zakupu.
                 </li>
                 <li>
-                    <strong>Технические неисправности:</strong> При
-                    возникновении критических ошибок в инфраструктуре 
-                    <strong><?= $fullDomain ?></strong>, которые делают разработку или деплой ботов невозможными и не были
-                    устранены нашей командой в разумные сроки.
+                    <strong>Usterki techniczne:</strong> W przypadku 
+                    wystąpienia krytycznych błędów w infrastrukturze 
+                    <strong><?= $fullDomain ?></strong>, które uniemożliwiają rozwój lub wdrażanie botów i nie zostały 
+                    usunięte przez nasz zespół w rozsądnym terminie.
                 </li>
                 <li>
-                    <strong>«Период охлаждения»:</strong> Если вы
-                    решили отказаться от подписки или доступа в течение 14 (четырнадцати) календарных
-                    дней с момента оплаты, при условии, что вы еще не использовали значительный объем вычислительных мощностей или материалов.
+                    <strong>„Okres na ochłonięcie”:</strong> Jeśli 
+                    zdecydujesz się zrezygnować z subskrypcji lub dostępu w ciągu 14 (czternastu) dni kalendarzowych 
+                    od momentu płatności, pod warunkiem, że nie wykorzystałeś jeszcze znacznej części zasobów obliczeniowych lub materiałów.
                 </li>
             </ul>
 
-            <h2 data-aos="fade-up">Процедура запроса на возврат</h2>
+            <h2 data-aos="fade-up">Procedura zgłoszenia żądania zwrotu</h2>
             <p data-aos="fade-up">
-                Чтобы инициировать процедуру возврата на платформе <strong><?= $domainTitle ?></strong>, пожалуйста, выполните
-                следующие шаги:
+                Aby zainicjować procedurę zwrotu na platformie <strong><?= $domainTitle ?></strong>, prosimy o wykonanie 
+                następujących kroków:
             </p>
             <ol class="custom-list" data-aos="fade-up">
                 <li>
-                    Составьте запрос и отправьте его на нашу почту поддержки:
+                    Przygotuj zgłoszenie i wyślij je na nasz e-mail wsparcia: 
                     <a href="mailto:support@<?= $fullDomain ?>" class="text-link">support@<?= $fullDomain ?></a>.
                 </li>
                 <li>
-                    В теме письма укажите: «Refund Request / Запрос на возврат».
+                    W temacie wiadomości wpisz: „Refund Request / Wniosek o zwrot”.
                 </li>
                 <li>
-                    Укажите ваши данные: имя, email регистрации и ID транзакции или название тарифного плана.
+                    Podaj swoje dane: imię, e-mail rejestracyjny oraz ID transakcji lub nazwę planu taryfowego.
                 </li>
                 <li>
-                    Подробно опишите техническую или иную причину запроса со ссылкой на наши условия.
+                    Szczegółowo opisz techniczną lub inną przyczynę wniosku, odwołując się do naszych warunków.
                 </li>
                 <li>
-                    Служба технического контроля рассмотрит ваш запрос и свяжется с вами в течение 3-х рабочих дней.
+                    Dział kontroli technicznej rozpatrzy Twój wniosek i skontaktuje się z Tobą w ciągu 3 dni roboczych.
                 </li>
             </ol>
 
-            <h2 data-aos="fade-up">Сроки и способ возврата</h2>
+            <h2 data-aos="fade-up">Terminy i sposób zwrotu</h2>
             <p data-aos="fade-up">
-                После одобрения запроса возврат денежных средств будет
-                произведен в течение 7–14 рабочих дней. Средства возвращаются
-                тем же способом, которым была совершена оплата. Обратите внимание, что фактический срок зачисления
-                зависит от регламента работы вашего банка или платежной системы в <strong>Италии</strong> или стране вашего пребывания в ЕС.
+                Po zatwierdzeniu wniosku, zwrot środków zostanie 
+                dokonany w ciągu 7–14 dni roboczych. Środki są zwracane 
+                tą samą metodą, którą dokonano płatności. Należy pamiętać, że faktyczny termin zaksięgowania 
+                zależy od procedur Twojego banku lub systemu płatniczego w <strong>Polsce</strong> lub kraju Twojego pobytu w UE.
             </p>
 
-            <h2 data-aos="fade-up">Исключения и ограничения</h2>
-            <p data-aos="fade-up">Возврат средств не может быть осуществлен, если:</p>
+            <h2 data-aos="fade-up">Wyjątki i ograniczenia</h2>
+            <p data-aos="fade-up">Zwrot środków nie może zostać zrealizowany, jeśli:</p>
             <ul class="pages__list" data-aos="fade-up">
                 <li>
-                    Запрос подан по истечении 14 календарных дней с момента оплаты услуг.
+                    Wniosek został złożony po upływie 14 dni kalendarzowych od momentu opłacenia usług.
                 </li>
                 <li>
-                    Вы уже использовали более 50% лимитов запросов к API или скачали исходные коды готовых AI-ассистентов.
+                    Wykorzystano już ponad 50% limitów zapytań do API lub pobrano kody źródłowe gotowych asystentów AI.
                 </li>
                 <li>
-                    Проблемы с доступом вызваны техническими неполадками на стороне пользователя (ПО, провайдер или настройки прокси).
+                    Problemy z dostępem wynikają z problemów technicznych po stronie użytkownika (oprogramowanie, dostawca internetu lub ustawienia proxy).
                 </li>
                 <li>
-                    Были нарушены правила использования платформы <strong><?= $domainTitle ?></strong> (User Agreement).
+                    Naruszone zostały zasady korzystania z platformy <strong><?= $domainTitle ?></strong> (User Agreement).
                 </li>
             </ul>
 
-            <h2 data-aos="fade-up">Изменения в политике</h2>
+            <h2 data-aos="fade-up">Zmiany w polityce</h2>
             <p data-aos="fade-up">
-                <strong><?= $domainTitle ?></strong> оставляет за собой право обновлять настоящую
-                Политику. Актуальная версия всегда доступна в футере сайта <strong><?= $fullDomain ?></strong>.
+                <strong><?= $domainTitle ?></strong> zastrzega sobie prawo do aktualizacji niniejszej 
+                Polityki. Aktualna wersja jest zawsze dostępna w stopce strony <strong><?= $fullDomain ?></strong>.
             </p>
 
-            <h2 data-aos="fade-up">Свяжитесь с нами</h2>
+            <h2 data-aos="fade-up">Kontakt z nami</h2>
             <p data-aos="fade-up">
-                По всем вопросам, связанным с финансовыми операциями и условиями использования AI-моделей:
+                W przypadku pytań związanych z operacjami finansowymi i warunkami korzystania z modeli AI:
                 <br><br>
                 Email: <a href="mailto:support@<?= $fullDomain ?>" class="text-link">support@<?= $fullDomain ?></a><br>
-                Телефон: <a href="tel:+390697638374" class="text-link">+39 06 9763 8374</a>
+                Telefon: <a href="tel:+48221074851" class="text-link">+48 22 107 48 51</a>
             </p>
         </div>
     </section>
@@ -164,23 +164,22 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <?= $domainTitle ?>
                 </a>
                 <p class="footer__description">
-                    Разрабатываем решения, которые меняют правила игры. От простых чат-интерфейсов до сложных нейронных
-                    экосистем.
+                    Projektujemy rozwiązania, które zmieniają zasady gry. Od prostych interfejsów czatowych po złożone ekosystemy neuronowe.
                 </p>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
+                <h4 class="footer__title">Nawigacja</h4>
                 <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#capabilities">Возможности</a></li>
-                    <li><a href="./#process">Процесс</a></li>
-                    <li><a href="./#blog">Блог</a></li>
+                    <li><a href="./#hero">Główna</a></li>
+                    <li><a href="./#capabilities">Możliwości</a></li>
+                    <li><a href="./#process">Proces</a></li>
+                    <li><a href="./#blog">Blog</a></li>
                 </ul>
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
+                <h4 class="footer__title">Dokumenty</h4>
                 <ul class="footer__links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
@@ -193,46 +192,41 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
             </div>
 
             <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
+                <h4 class="footer__title">Kontakt</h4>
                 <ul class="footer__contacts">
                     <li>
-                        <a href="tel:+390697638374">+39 06 9763 8374</a>
+                        <a href="tel:+48221074851">+48 22 107 48 51</a>
                     </li>
                     <li>
-                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
-                            <?= $fullDomain ?>
-                        </a>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
                     </li>
                     <li>
-                        <span>Via dei Condotti, 10, 00187 Roma RM, Italy</span>
+                        <span>ul. Marszałkowska 126, 00-008 Warszawa, Polska</span>
                     </li>
                 </ul>
             </div>
         </div>
         <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Платформа доступна в Европе.
-            </p>
+            <p>&copy; 2026 <?= $domainTitle ?>. Platforma dostępna w Europie.</p>
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu">
     <nav class="mobile-nav">
         <ul>
-            <li><a href="./#hero">Главная</a></li>
-            <li><a href="./#capabilities">Возможности</a></li>
-            <li><a href="./#process">Процесс</a></li>
-            <li><a href="./#blog">Блог</a></li>
+            <li><a href="./#hero">Główna</a></li>
+            <li><a href="./#capabilities">Możliwości</a></li>
+            <li><a href="./#process">Proces</a></li>
+            <li><a href="./#blog">Blog</a></li>
             <li><a href="./#faq">FAQ</a></li>
-            <li><a href="./#contact" class="btn btn--beige">Связаться</a></li>
+            <li><a href="./#contact" class="btn btn--beige">Kontakt</a></li>
         </ul>
     </nav>
 </div>
 
 <div id="cookie-popup" class="cookie-popup">
     <div class="cookie-popup__content">
-        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
-                политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--beige btn--sm">Принять</button>
+        <p>Ta strona używa plików cookies w celu poprawy działania. Więcej szczegółów w naszej <a href="./cookies.php">Polityce Cookies</a>.</p>
+        <button id="cookie-accept" class="btn btn--beige btn--sm">Akceptuj</button>
     </div>
 </div>
 <script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script>
